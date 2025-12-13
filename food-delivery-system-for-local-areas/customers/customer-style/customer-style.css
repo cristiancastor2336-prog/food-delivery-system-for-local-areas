@@ -1,0 +1,102 @@
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    background-color: black;
+    padding: 0;
+    margin: 0;
+    
+}
+
+/* image of the burger */
+
+header.logo {
+    position: absolute;
+    top: 20px;
+    left: 1px;
+}
+
+.login-image img {
+    margin-left: -400px;
+    height: 600px;
+    margin-bottom: -400px;
+    transition: all 0.3s;
+}
+
+.login-image img:hover {
+    transform: translateY(-2px);
+}
+
+/* login page title */
+
+.login-title {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #ffffff;
+}   
+.customer-login-container {
+    margin-top: -300px;
+    margin-right: -700px;
+    background-color: #211f1f;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 350px;
+}
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 3px;
+}
+
+input {
+    margin-top: 10px;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+}
+/* submit button */
+
+button, #loginBtn {
+    margin-top: 10px;
+    padding: 0.75rem; 
+    font-size: 0.9rem;
+    background-color: #28a745;
+    color: white;
+    border: none; 
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    margin-bottom: 10px;
+    transition: all 0.3s;
+}
+
+button:hover, #loginBtn:hover {
+    transform: translateY(-1px);
+    background-color: #28a746d2;
+
+}
+
+.customer-register-link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 17px;
+    color: #ffffff;
+}
+
+.customer-register-link a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
